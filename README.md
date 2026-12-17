@@ -1,0 +1,2 @@
+# Python-Basic-Conditional-Statements-40-Questions-
+40 beginner-friendly Python practice problems on if, elif, else, nested conditions, comparison and logical operators, truthiness, and edge cases. Built to strengthen decision-making logic from basic checks to multi-branch scenarios with clear solutions, helpful explanations, and clean code structure for learners practicing core Python control flow.
