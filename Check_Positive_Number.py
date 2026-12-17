@@ -3,9 +3,10 @@
 # Return "Positive" or an empty string.
 
 def check_positive(n):
-    if n > 0:
-        return "Positive"
-    return ""
+    # Write your code here
+    if(n>0):
+        return("Number is Positive")
+    return("")
 n=eval(input("Enter the Number: "))
-check_positive(n)
-
+result=check_positive(n)
+print(result)
